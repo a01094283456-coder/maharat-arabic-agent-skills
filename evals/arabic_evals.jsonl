@@ -139,3 +139,4 @@
 {"id": "sentence-7", "task": "sentence", "input": "سنتعلم غدا", "expected": "هنتعلم بكره"}
 {"id": "sentence-8", "task": "sentence", "input": "الطعام لذيذ جدا", "expected": "الأكل لذيذ أوي"}
 {"id": "sentence-9", "task": "sentence", "input": "كيف حالك اليوم؟", "expected": "إزيك النهارده؟"}
+{"id": "hw-01", "task": "handwriting", "input": "السلام عليكم ورحمة الله وبركاته", "expected_contains": "السلام"}
