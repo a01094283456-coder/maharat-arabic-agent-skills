@@ -4,6 +4,8 @@
 
 **[Live demo with before/after examples](https://a01094283456-coder.github.io/maharat-arabic-agent-skills/)**
 
+> Try ready-to-install skills on Agensi — start free with [Egyptian Dialect Translator (Masri)](https://www.agensi.io/skills/egyptian-dialect-translator-masri). All skills: https://www.agensi.io/creators/ahmed-ahmed
+
 **Agent Skills and MCP tools for Arabic and Egyptian dialect, built for the workflows global tools still miss.**
 
 Arabic is supported in many AI products. Egyptian dialect, RTL documents, Arabic handwriting workflows, local receipts, WhatsApp customer flows, and curriculum structure are not. Maharat packages that missing layer as portable `SKILL.md` skills plus a dependency-free MCP server.
